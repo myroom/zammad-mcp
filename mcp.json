@@ -1,0 +1,6 @@
+"mcpServers": {
+    "zammad": {
+      "type": "http",
+      "url": "http://docker:8001/mcp/"
+    }
+  }

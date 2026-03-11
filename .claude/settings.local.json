@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__zammad__zammad_search_tickets",
+      "Bash(find \"C:/Projects/zammad-mcp\" -maxdepth 3 -type f \\\\\\( -name \"*.yml\" -o -name \"*.yaml\" -o -name \"Dockerfile*\" -o -name \"docker-compose*\" -o -name \"setup.py\" -o -name \"pyproject.toml\" -o -name \"package.json\" -o -name \"*.py\" -o -name \"README*\" \\\\\\) 2>/dev/null | head -40)",
+      "Bash(git init:*)",
+      "Bash(git status:*)",
+      "Bash(git add:*)"
+    ]
+  }
+}
